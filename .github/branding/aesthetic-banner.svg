@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title desc">
+  <title id="title">RepoMedic</title>
+  <desc id="desc">Repomed. Evidence-driven software repair.</desc>
+  <!-- GitHub identification plate adapted from Aesthetic-001 v2.0.0 visual product 2eabde660e5625aae483b4ee0088c3015bd11aede240dc030f2044af37521121. -->
+  <rect width="1200" height="288" fill="#111315"/>
+  <rect x="1" y="1" width="1198" height="286" fill="none" stroke="#2B3035" stroke-width="2"/>
+  <rect x="40" y="36" width="4" height="216" fill="#2B3035"/>
+  <g font-family="DejaVu Sans Mono, Consolas, monospace" fill="#D9DEE2">
+    <rect x="64" y="40" width="8" height="18" fill="#C48A32"/>
+    <text x="88" y="55" font-size="20" letter-spacing="2">Repomed</text>
+    <text x="64" y="151" font-size="88" font-weight="700" letter-spacing="-2">RepoMedic</text>
+    <text x="64" y="202" font-size="27">Evidence-driven software repair</text>
+    <path d="M64 222H1136" stroke="#2B3035" stroke-width="2"/>
+    <text x="64" y="250" font-size="17" letter-spacing="1">SOFTWARE REPAIR</text>
+  </g>
+</svg>

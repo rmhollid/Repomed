@@ -1,3 +1,5 @@
+![RepoMedic](.github/branding/aesthetic-banner.svg)
+
 # RepoMedic
 
 RepoMedic is a deliberately narrow, evidence-driven software repair agent built for the 2026 All Things Agentic Hackathon.
