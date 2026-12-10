@@ -17,7 +17,7 @@ gcloud services enable \
 gcloud run deploy "$SERVICE" \
   --source . \
   --region "$REGION" \
-  --allow-unauthenticated \
+  --no-allow-unauthenticated \
   --set-env-vars "GEMINI_API_KEY=$GEMINI_API_KEY,GEMINI_MODEL=gemini-3.5-flash"
 
 echo
